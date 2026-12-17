@@ -67,17 +67,11 @@ I'm a Colombian data engineer and data analyst with a passion for transforming r
 
 <!-- stats (start) -->
 <p align="center">
-  <img alt="Profile Details & Activity" src="./profile-summary-card-output/tokyonight/0-profile-details.svg"/>
+  <img alt="GitHub Overview & Activity" src="./metrics/github-overview.svg"/>
 </p>
 
 <p align="center">
-  <img alt="GitHub Stats" src="./profile-summary-card-output/tokyonight/3-stats.svg"/>
-  <img alt="Top Languages by Repo" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg"/>
-</p>
-
-<p align="center">
-  <img alt="Top Languages by Commit" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg"/>
-  <img alt="Productive Time" src="./profile-summary-card-output/tokyonight/4-productive-time.svg"/>
+  <img alt="Most Used Languages" src="./metrics/github-languages.svg"/>
 </p>
 
 <p align="center">
